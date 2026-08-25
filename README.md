@@ -4,10 +4,10 @@ SQL solutions to StrataScratch practice problems, organized by topic. Written wh
 
 ## Topics
 
-- **joins/** — JOIN patterns (inner, left, self-joins)
+- **aggregations/** — `GROUP BY`, `HAVING`, aggregate functions
 - **subqueries/** — derived tables and correlated subqueries
 - **window-functions/** — `ROW_NUMBER()`, `PARTITION BY`, ranking, running totals
-- **aggregations/** — `GROUP BY`, `HAVING`, aggregate functions
+- **joins/** — JOIN patterns (inner, left, self-joins)
 
 ## Format
 
